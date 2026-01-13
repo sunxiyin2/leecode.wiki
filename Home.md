@@ -2,6 +2,7 @@ Leecode Notes
 
 1.单调栈，接雨水
 新增元素和栈顶元素比较，用于求数组找你改右边第一个比其大或小的元素
+``
 class Solution:
     def trap(self, height: List[int]) -> int:
         n = len(height)
@@ -20,3 +21,4 @@ class Solution:
                 water += currHeight *currWidth
             stack.append(i)
         return water
+``
